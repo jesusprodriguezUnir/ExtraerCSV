@@ -99,7 +99,7 @@ C) Configurar un bypass en Kibana para acceso programático
    Endpoint: https://elk.unir.net/api/elasticsearch
 
 Test de conexión:
-  curl -k -u dev-academico:oov7Bah5eimu]e3Aiphiip2L https://elk.unir.net:9200/
+  curl -k -u "$PROXY_USER:$PROXY_PASSWORD" https://elk.unir.net:9200/
 
 Actualmente devuelve: 302 redirect (redirección a /login)
 Esperado: JSON con información del cluster
