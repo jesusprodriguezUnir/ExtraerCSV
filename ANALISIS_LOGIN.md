@@ -123,7 +123,7 @@ indices = es.cat.indices()  # ✅ Funciona
    - Las credenciales deben enviarse como HTTP Basic Auth en cada request
 
 2. **HTTP Basic Auth es funcional**
-   - Las credenciales `dev-academico / oov7Bah5eimu]e3Aiphiip2L` son válidas
+   - Las credenciales `dev-academico / <contraseña>` son válidas
    - Se aceptan en todas las requests a través del proxy
    - No se requieren tokens CSRF ni cookies especiales
 

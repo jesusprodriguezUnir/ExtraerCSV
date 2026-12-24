@@ -95,7 +95,7 @@ Result: NINGUNO ENCONTRADO ❌
 ### Test 3: HTTP Basic Auth
 ```python
 GET https://elk.unir.net/api/status \
-  -H "Authorization: Basic ZGV2LWFjYWRlbWljbzpvb3Y3QmFoNWVpdW0lNWVcM0FpcGhpaXAyTAo="
+  -H "Authorization: Basic <base64 de usuario:contraseña>"
 
 Result: 200 OK ✅
 {

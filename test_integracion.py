@@ -165,7 +165,7 @@ PRÓXIMOS PASOS:
 2. Ingresar:
    - Host: http://localhost:9200
    - Usuario: dev-academico
-   - Contraseña: oov7Bah5eimu]e3Aiphiip2L
+   - Contraseña: la definida en PROXY_PASSWORD (.env)
 3. Hacer clic en "Conectar"
 4. Probar queries en "Dashboard"
 

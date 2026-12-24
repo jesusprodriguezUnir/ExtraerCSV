@@ -120,7 +120,7 @@ Terminal 3 - Para probar curl (opcional):
   → Verifica que las credenciales en app_web sean:
     Host: http://localhost:9200 (NO https)
     Usuario: dev-academico
-    Contraseña: oov7Bah5eimu]e3Aiphiip2L
+    Contraseña: la definida en PROXY_PASSWORD (.env)
 
 "El proxy devuelve 502"
   → El servidor elk.unir.net no responde
